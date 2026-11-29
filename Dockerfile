@@ -38,8 +38,9 @@ LABEL org.opencontainers.image.title="mcpg-operator" \
       org.opencontainers.image.licenses="Apache-2.0"
 
 # ca-certificates for outbound TLS (OCI registries, the Kubernetes API);
-# tini for PID-1 signal handling.
-RUN apt-get update \
+# tini for PID-1 signal handling. The upgrade takes Debian security fixes the
+# upstream slim image does not carry yet.
+RUN apt-get update && apt-get upgrade -y --no-install-recommends \
     && apt-get install -y --no-install-recommends ca-certificates tini \
     && rm -rf /var/lib/apt/lists/*
 
