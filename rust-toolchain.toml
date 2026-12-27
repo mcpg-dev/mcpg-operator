@@ -1,3 +1,4 @@
 [toolchain]
-channel = "stable"
+# An exact release: the lints of a newer Rust do not change this line of work.
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
