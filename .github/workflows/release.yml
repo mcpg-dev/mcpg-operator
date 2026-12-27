@@ -28,7 +28,7 @@ permissions:
 jobs:
   release:
     # A reviewed commit of mcpg-dev/.github; the release pipeline moves it.
-    uses: mcpg-dev/.github/.github/workflows/release.yml@5e21a84fad250b7aab8da6adf44d70dbb762ca18
+    uses: mcpg-dev/.github/.github/workflows/release.yml@c90470f5320e3ae127d498a950c73a87af22833c
     with:
       tier: product
       has_image: true
